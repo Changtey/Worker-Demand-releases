@@ -2,20 +2,20 @@
 
 [Home](../README.md) · [User guide](USER_GUIDE.md) · [Features](FEATURES.md)
 
-**Screens captured for desktop 1.4.52 and Android 1.4.52 · 2026-12-09.**
+**Screens captured for desktop 1.4.53 and Android 1.4.53 · 2026-12-09.**
 
 ## Published apps
 
-Published downloads: desktop **1.4.52**, Android **1.4.52**.
+Published downloads: desktop **1.4.53**, Android **1.4.53**.
 
 | Device | Download |
 | --- | --- |
-| Windows 64-bit | [Download 1.4.52](https://github.com/Changtey/Worker-Demand-releases/releases/download/v1.4.52/VBGRAMG-DEO-Assistant-1.4.52-Setup.exe) |
-| Linux Debian / Ubuntu | [Download 1.4.52](https://github.com/Changtey/Worker-Demand-releases/releases/download/v1.4.52/VBGRAMG-DEO-Assistant-1.4.52-Linux-x64.deb) |
-| Linux AppImage | [Download 1.4.52](https://github.com/Changtey/Worker-Demand-releases/releases/download/v1.4.52/VBGRAMG-DEO-Assistant-1.4.52-Linux-x64.AppImage) |
-| Android APK | [Download 1.4.52](https://github.com/Changtey/Worker-Demand-releases/releases/download/v1.4.52/Worker-Demand-1.4.52.apk) |
+| Windows 64-bit | [Download 1.4.53](https://github.com/Changtey/Worker-Demand-releases/releases/download/v1.4.53/VBGRAMG-DEO-Assistant-1.4.53-Setup.exe) |
+| Linux Debian / Ubuntu | [Download 1.4.53](https://github.com/Changtey/Worker-Demand-releases/releases/download/v1.4.53/VBGRAMG-DEO-Assistant-1.4.53-Linux-x64.deb) |
+| Linux AppImage | [Download 1.4.53](https://github.com/Changtey/Worker-Demand-releases/releases/download/v1.4.53/VBGRAMG-DEO-Assistant-1.4.53-Linux-x64.AppImage) |
+| Android APK | [Download 1.4.53](https://github.com/Changtey/Worker-Demand-releases/releases/download/v1.4.53/Worker-Demand-1.4.53.apk) |
 
-[Release notes and checksums](https://github.com/Changtey/Worker-Demand-releases/releases/tag/v1.4.52).
+[Release notes and checksums](https://github.com/Changtey/Worker-Demand-releases/releases/tag/v1.4.53).
 
 The linked release notes describe what was built, checked and published. A current source picture does not update an installed app or replace an installation file.
 
@@ -49,12 +49,12 @@ Work Demand charging was turned on after the app publication. Browser automation
 
 This online service update applies to the existing app downloads. The recharge package stays ₹50 for 50 Balance. No installation file was replaced. The earlier release notes describe the charging setting at the time they were written.
 
-**Published 1.4.52**
+**Published 1.4.53**
 
-- **The app now talks to the office server** at wd-api.lazyfit.in. Your login
-- **Recharge is switched off while the payment account is reconnected.** Office
-- **The public download page now checks referral codes correctly.** Its own
-- **Live updates (Realtime)** work on the new server after two fixes: the path
+- **The phone app checks for updates during the day.** Before, it only checked
+- **A ready update is tried as soon as you next open the app.** If Android did
+- **The app no longer pretends an install opened when Android blocked it in the
+- **Windows is unchanged and fully automatic:** it checks at start and every
 
 These pictures were refreshed from the source used for this publication.
 

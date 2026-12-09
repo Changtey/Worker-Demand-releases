@@ -1,17 +1,17 @@
 {
   "format": 1,
-  "captured_at": "2026-12-09T03:49:22.444619+00:00",
+  "captured_at": "2026-12-09T09:32:59.226055+00:00",
   "mode": "release",
   "source_versions": {
-    "desktop": "1.4.52",
-    "android": "1.4.52"
+    "desktop": "1.4.53",
+    "android": "1.4.53"
   },
   "published_versions": {
-    "desktop": "1.4.52",
-    "android": "1.4.52"
+    "desktop": "1.4.53",
+    "android": "1.4.53"
   },
-  "published_notes_sha256": "18256affae24e5fbbb23fedb042e9fa65c5fda2f1bb43186ec78c4dd5155bce2",
-  "source_fingerprint": "ead16a2999a86420513ac1f19bc71ef9849e421b02f9c678c05db3e6cbcc9d52",
+  "published_notes_sha256": "af92c0685e0589d3a87f4107c8b19c96338b535a18a11fbeef06754d1a6a5a35",
+  "source_fingerprint": "4ddbb0677aa4439b0cae77953efaaf8f35018d4ab6027bdec6a6974718cb7a37",
   "data": "Fictional, memory-only records. External traffic blocked.",
   "official_actions": false,
   "physical_android_device_tested": false,
@@ -162,15 +162,15 @@
       "app": "Android",
       "caption": "Check your role and assigned area, or sign out. Android follows the phone system colours.",
       "path": "docs/screenshots/15-my-account.png",
-      "sha256": "fc58e4e90a38870f4ff1261a15f6fa4a3b32b7493e7c998b6776fa859f6f71b5",
+      "sha256": "5507d8b7370b832bf7246f2a3cfd0b945359b4702c9a7e9c8885a7fb2187f9df",
       "width": 1236,
       "height": 2745
     }
   ],
   "documents": {
-    "README.md": "fc5ccb9563d628920f3ea431015b1f5f1faa8e085a78217b81a5e31343cff661",
-    "docs/USER_GUIDE.md": "94c110f7eac086a680cff7805ab5b15b14cbbc59528d4e999bc9d11accfbfd54",
-    "docs/FEATURES.md": "48a56b8846ce098d98c1dc3908a0fe0b1b666c4ac5f21006fd2c78ffe0745cf5",
-    "docs/LATEST_CHANGES.md": "0b0068c332d5c413806ca0b64e5854eabb3e7fef451272d34dbbdda6074358ca"
+    "README.md": "ce7725282d1ea904f8bb6b453db2f5ba7fbfbb2b5800fa757b235c9032b748ff",
+    "docs/USER_GUIDE.md": "332994d563824d7084bc3b6035c088de6339dcb9e7bf6334e0e9c308e99c60b1",
+    "docs/FEATURES.md": "5773d3e996f6a853abf36bc275b46f9375afd2dede26e3b0b5d6ad1729bd778f",
+    "docs/LATEST_CHANGES.md": "ba50a1a20aeb9c9021494be9efca1d1ba0f2186a0ade33591cfa67b8e3368cc5"
   }
 }
