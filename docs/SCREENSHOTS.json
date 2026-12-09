@@ -1,17 +1,17 @@
 {
   "format": 1,
-  "captured_at": "2026-11-26T11:56:53.186528+00:00",
+  "captured_at": "2026-12-09T03:49:22.444619+00:00",
   "mode": "release",
   "source_versions": {
-    "desktop": "1.4.51",
-    "android": "1.4.51"
+    "desktop": "1.4.52",
+    "android": "1.4.52"
   },
   "published_versions": {
-    "desktop": "1.4.51",
-    "android": "1.4.51"
+    "desktop": "1.4.52",
+    "android": "1.4.52"
   },
-  "published_notes_sha256": "1bf08c75255bdefb60272a838fc6be476b75a140a48af5f9a24ec6b492643a87",
-  "source_fingerprint": "83c6a39c871416f6390d0908694c473114801b592538d028475c8dda60a0ba2c",
+  "published_notes_sha256": "18256affae24e5fbbb23fedb042e9fa65c5fda2f1bb43186ec78c4dd5155bce2",
+  "source_fingerprint": "ead16a2999a86420513ac1f19bc71ef9849e421b02f9c678c05db3e6cbcc9d52",
   "data": "Fictional, memory-only records. External traffic blocked.",
   "official_actions": false,
   "physical_android_device_tested": false,
@@ -22,7 +22,7 @@
       "app": "Android",
       "caption": "See assigned areas and start a work request.",
       "path": "docs/screenshots/01-dashboard.png",
-      "sha256": "f2d7d541579b8a47dc0914094ff75883fc131b27e375c8f34f5773e61495508f",
+      "sha256": "a69fac78ca36812c16e8feedca7b9cb5a9ccae952a9ef3256f20c5c6d9541f70",
       "width": 1236,
       "height": 2745
     },
@@ -162,15 +162,15 @@
       "app": "Android",
       "caption": "Check your role and assigned area, or sign out. Android follows the phone system colours.",
       "path": "docs/screenshots/15-my-account.png",
-      "sha256": "059d7d25083353fc67b22e1d68c39729e6613a910de47fd2b221b23089e53bea",
+      "sha256": "fc58e4e90a38870f4ff1261a15f6fa4a3b32b7493e7c998b6776fa859f6f71b5",
       "width": 1236,
       "height": 2745
     }
   ],
   "documents": {
-    "README.md": "904d99235d894110aa88e96c0b6298d50725707f2b2b87ae8f3d12594829c2e7",
-    "docs/USER_GUIDE.md": "170353431901a37c47eaffab5be7b9b1dc12287aaaa6308fd8e18b89dd51cb5b",
-    "docs/FEATURES.md": "9d506190c34f538b5c1a14ac8bf8128e80b6f232928d44ffa45f035a58f35418",
-    "docs/LATEST_CHANGES.md": "96df659bb68d813a6f3cfccb1d03219274ee07e4ab75628ffc136cf833303d51"
+    "README.md": "fc5ccb9563d628920f3ea431015b1f5f1faa8e085a78217b81a5e31343cff661",
+    "docs/USER_GUIDE.md": "94c110f7eac086a680cff7805ab5b15b14cbbc59528d4e999bc9d11accfbfd54",
+    "docs/FEATURES.md": "48a56b8846ce098d98c1dc3908a0fe0b1b666c4ac5f21006fd2c78ffe0745cf5",
+    "docs/LATEST_CHANGES.md": "0b0068c332d5c413806ca0b64e5854eabb3e7fef451272d34dbbdda6074358ca"
   }
 }
